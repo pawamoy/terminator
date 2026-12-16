@@ -34,7 +34,7 @@ except (ImportError, ValueError):
 
 """Terminator Plugin AutoTheme"""
 class AutoTheme(plugin.MenuItem):
-    """Add custom commands to the terminal menu"""
+    """Switch terminal profiles to follow the system's light or dark theme."""
     capabilities = ['terminal_menu']
 
     light = ''

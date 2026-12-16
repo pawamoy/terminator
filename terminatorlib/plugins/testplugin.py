@@ -4,6 +4,7 @@ import terminatorlib.plugin as plugin
 AVAILABLE = ['TestPlugin']
 
 class TestPlugin(plugin.Plugin):
+    """Provide a sample plugin for testing Terminator's plugin system."""
     capabilities = ['test']
 
     def do_test(self):

@@ -404,8 +404,9 @@ class RemoteProcWatch(object):
         self.loop.close()
 
 class Remote(MenuItem):
-    """
-    Add remote commands to the terminal menu
+    """Clone SSH, Docker, and Podman sessions into new terminals from the terminal menu.
+
+    Terminal profiles can be selected automatically based on the remote host or session type.
     """
     capabilities = ['terminal_menu']
 

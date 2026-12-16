@@ -7,6 +7,7 @@ AVAILABLE = ['CurrDirOpen']
 
 
 class CurrDirOpen(plugin.MenuItem):
+    """Add a terminal menu option to open the current directory in a file manager."""
     capabilities = ['terminal_menu']
     config = None
 

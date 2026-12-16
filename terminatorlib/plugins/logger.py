@@ -13,7 +13,7 @@ from terminatorlib.translation import _
 AVAILABLE = ['Logger']
 
 class Logger(plugin.MenuItem):
-    """ Add custom command to the terminal menu"""
+    """Add terminal menu options to start and stop saving terminal output to a file."""
     capabilities = ['terminal_menu']
     loggers = None
     dialog_action = Gtk.FileChooserAction.SAVE

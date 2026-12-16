@@ -1868,10 +1868,11 @@ class PrefsEditor:
         self.config.save()
 
     def set_plugin(self, plugin):
-        """Show the preferences for the selected plugin, if any"""
+        """Show the description of the selected plugin."""
         pluginpanelabel = self.builder.get_object('pluginpanelabel')
-        pluginconfig = self.config.plugin_get_config(plugin)
-        # FIXME: Implement this, we need to auto-construct a UI for the plugin
+        description = self.registry.get_plugin_description(plugin)
+        pluginpanelabel.set_text(description or _('No description available for this plugin.'))
+        # FIXME: Add configuration controls for plugin preferences.
 
     def on_profile_name_edited(self, cell, path, newtext):
         """Update a profile name"""

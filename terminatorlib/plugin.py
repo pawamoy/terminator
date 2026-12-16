@@ -25,6 +25,7 @@ True
 
 import sys
 import os
+import inspect
 from . import borg
 from .config import Config
 from .util import dbg, err, get_config_dir
@@ -141,6 +142,11 @@ for %s' % (len(self.instances), capability))
         """Return a list of all available plugins whether they are enabled or
         disabled"""
         return(list(self.available_plugins.keys()))
+
+    def get_plugin_description(self, plugin):
+        """Return the plugin's class docstring without enabling the plugin."""
+        description = self.available_plugins[plugin].__doc__
+        return inspect.cleandoc(description) if description else ''
 
     def is_enabled(self, plugin):
         """Return a boolean value indicating whether a plugin is enabled or

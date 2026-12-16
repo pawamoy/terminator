@@ -19,6 +19,7 @@ from terminatorlib import util
 AVAILABLE = ['SaveUserSessionLayout']
 
 class SaveUserSessionLayout(plugin.MenuItem):
+    """Add a terminal menu option to save the session layout and working directories."""
     capabilities = ['terminal_menu', 'session']
 
     config = None

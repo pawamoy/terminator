@@ -32,7 +32,7 @@ hush_period = float(config.plugin_get('ActivityWatch', 'hush_period',
                                         10.0))
 
 class ActivityWatch(plugin.MenuItem):
-    """Add custom commands to the terminal menu"""
+    """Add a terminal menu option to notify when terminal output changes."""
     capabilities = ['terminal_menu']
     watches = None
     last_notifies = None
@@ -98,7 +98,7 @@ class ActivityWatch(plugin.MenuItem):
         return True
 
 class InactivityWatch(plugin.MenuItem):
-    """Add custom commands to notify when a terminal goes inactive"""
+    """Add a terminal menu option to notify when a terminal stops producing output."""
     capabilities = ['terminal_menu']
     watches = None
     last_activities = None

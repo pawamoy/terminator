@@ -5,6 +5,7 @@ import terminatorlib.plugin as plugin
 AVAILABLE = ['InsertTermName']
 
 class InsertTermName(plugin.MenuItem):
+   """Add a terminal menu option to insert the terminal's name."""
    capabilities = ['terminal_menu']
    config = None
 

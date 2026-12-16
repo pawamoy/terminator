@@ -17,6 +17,7 @@ from terminatorlib import util
 AVAILABLE = ['SaveLastSessionLayout']
 
 class SaveLastSessionLayout(plugin.Plugin):
+    """Automatically save the session layout and working directories for later use."""
     capabilities = ['session']
 
     config = None

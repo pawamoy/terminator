@@ -14,7 +14,7 @@ from terminatorlib.util import widget_pixbuf
 AVAILABLE = ['TerminalShot']
 
 class TerminalShot(plugin.MenuItem):
-    """Add custom commands to the terminal menu"""
+    """Add a terminal menu option to save a screenshot of the terminal."""
     capabilities = ['terminal_menu']
     dialog_action = Gtk.FileChooserAction.SAVE
     dialog_buttons = (_("_Cancel"), Gtk.ResponseType.CANCEL,

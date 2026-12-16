@@ -28,6 +28,10 @@ else:
     AVAILABLE = []
 
 class CommandNotify(plugin.Plugin):
+    """Show a notification when a command finishes in an unfocused terminal.
+
+    Requires shell integration that sends VTE notifications when the prompt appears.
+    """
     capabilities = ['command_watch']
     watched = set()
 

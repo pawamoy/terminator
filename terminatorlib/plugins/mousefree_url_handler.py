@@ -36,6 +36,7 @@ PluginUrlEsc      = "Plugin Url Esc"
 PluginUrlLaunch   = "Plugin Url Launch"
 
 class MouseFreeURLHandler(plugin.Plugin):
+    """Use keyboard shortcuts to find, copy, and open URLs in terminal output."""
 
     capabilities = ['MouseFreeHandler']
     handler_name = 'MouseFreeHandler'
